@@ -1,0 +1,7 @@
+{
+    "company_name": "Смачна доставка",
+    "service_fee_rate": 0.07,
+    "page_size": 3,
+    "backup_file": "backup.pkl",
+    "report_file": "report.csv"
+}
