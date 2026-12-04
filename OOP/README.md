@@ -26,7 +26,6 @@
 
 1. Клонуйте репозиторій і перейдіть у папку проєкту:
    `git clone [https://github.com/Valentine0987/ATPLR-1/tree/main/OOP`
-   `cd food-delivery-system`
 2. Переконайтеся, що поруч із `main.py` лежить файл `config.json` (за потреби створіть його):
 
    ```json
