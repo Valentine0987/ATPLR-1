@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+backup.pkl
+report.csv
+delivery_stats.csv
+.vscode/
